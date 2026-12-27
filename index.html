@@ -1,27 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Everkind ABA Therapy LLC provides individualized, child-centered ABA therapy for children ages 2 to 10 in Fredericksburg, Virginia.">
-<title>Everkind ABA Therapy | Fredericksburg, VA</title>
+
+<title>Everkind ABA Therapy | Compassionate ABA Therapy in Virginia</title>
+
+<meta name="description" content="Everkind ABA Therapy LLC provides individualized ABA therapy for children ages 2–10 in Prince William County, Fredericksburg, Stafford, and Dumfries, Virginia.">
 
 <style>
+
 :root {
-  --green: #286e62;
-  --sage: #e5f1eb;
-  --blue: #eaf4fb;
-  --cream: #fafbf7;
-  --text: #263d39;
+  --navy: #19145D;
+  --turquoise: #00A4D6;
+  --pink: #E91679;
+  --green: #80AF35;
+  --gold: #FFBE20;
+  --cream: #FFF8EC;
+  --lightblue: #E9F8FF;
+  --lightpink: #FFF0F7;
+  --text: #303447;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   color: var(--text);
   background: white;
   line-height: 1.7;
@@ -29,477 +41,213 @@ body {
 
 header {
   background: white;
-  padding: 18px 7%;
+  padding: 18px 6%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 15px;
-  box-shadow: 0 2px 12px #00000010;
+  gap: 18px;
+  box-shadow: 0 3px 15px #00000012;
 }
 
 .logo {
-  color: var(--green);
-  font-size: 23px;
-  font-weight: bold;
+  color: var(--navy);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: var(--pink);
 }
 
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 16px;
 }
 
 nav a {
-  color: var(--text);
+  color: var(--navy);
   text-decoration: none;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: bold;
 }
 
-nav a:hover { color: var(--green); }
+nav a:hover {
+  color: var(--pink);
+}
 
 section {
-  padding: 65px 8%;
+  padding: 75px 8%;
   scroll-margin-top: 20px;
 }
 
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+
 .hero {
-  background: linear-gradient(125deg, var(--sage), var(--blue));
+  background: linear-gradient(125deg, var(--lightblue), var(--lightpink), var(--cream));
   text-align: center;
-  padding: 95px 8%;
+  padding: 100px 8%;
 }
 
 .hero h1 {
-  font-size: clamp(32px, 5vw, 52px);
-  color: var(--green);
+  font-size: clamp(34px, 5vw, 55px);
+  color: var(--navy);
   line-height: 1.2;
 }
 
 .hero p {
-  max-width: 740px;
+  max-width: 760px;
   margin: 20px auto;
   font-size: 19px;
 }
 
 h2 {
-  color: var(--green);
-  font-size: 31px;
+  color: var(--navy);
+  font-size: 34px;
 }
 
-h3 { color: var(--green); }
-
-.container {
-  max-width: 1100px;
-  margin: auto;
+h3 {
+  color: var(--navy);
 }
 
-.center { text-align: center; }
+.center {
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--pink);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 35px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 12px 6px;
+  transition: background .2s, transform .2s;
+}
+
+.btn:hover {
+  background: var(--navy);
+  transform: translateY(-2px);
+}
+
+.btn-blue {
+  background: var(--navy);
+}
 
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 22px;
-  margin-top: 30px;
+  gap: 24px;
+  margin-top: 35px;
 }
 
 .card {
   background: white;
-  padding: 27px;
-  border-radius: 16px;
-  box-shadow: 0 5px 20px #0000000c;
-  border: 1px solid #e4eee9;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 7px 25px #00000010;
+  border-top: 5px solid var(--turquoise);
 }
 
-.soft { background: var(--cream); }
-.sage { background: var(--sage); }
-.blue { background: var(--blue); }
+.card:nth-child(2) {
+  border-top-color: var(--pink);
+}
 
-.btn {
-  display: inline-block;
-  background: var(--green);
-  color: white;
-  padding: 13px 25px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 15px;
+.card:nth-child(3) {
+  border-top-color: var(--green);
+}
+
+.card:nth-child(4) {
+  border-top-color: var(--gold);
+}
+
+.softblue {
+  background: var(--lightblue);
+}
+
+.softpink {
+  background: var(--lightpink);
+}
+
+.cream {
+  background: var(--cream);
 }
 
 .quote {
-  font-size: 26px;
+  font-size: 27px;
   font-weight: bold;
-  color: var(--green);
+  color: var(--navy);
   text-align: center;
-  max-width: 800px;
   margin: 35px auto;
+  max-width: 850px;
 }
 
-ul { padding-left: 23px; }
+.highlight {
+  color: var(--pink);
+}
 
-li { margin-bottom: 9px; }
+ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 9px;
+}
 
 footer {
-  background: #194d44;
+  background: var(--navy);
   color: white;
+  padding: 40px 8%;
   text-align: center;
-  padding: 35px 8%;
 }
 
-footer a { color: white; }
-
-@media(max-width: 600px) {
-  header { justify-content: center; }
-  nav { justify-content: center; }
-  section { padding: 45px 6%; }
-  .hero { padding: 65px 6%; }
-  h2 { font-size: 27px; }
+footer a {
+  color: white;
 }
+
+@media(max-width: 650px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  section {
+    padding: 50px 6%;
+  }
+
+  .hero {
+    padding: 70px 6%;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+}
+
 </style>
 </head>
 
 <body>
 
 <header>
-  <div class="logo">Everkind ABA Therapy</div>
+  <div class="logo">
+    EVERKIND <span>ABA THERAPY</span>
+  </div>
+
   <nav aria-label="Main navigation">
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#services">Services</a>
     <a href="#approach">Our Approach</a>
     <a href="#credentials">Credentials</a>
-    <a href="#parents">For Parents</a>
+    <a href="#areas">Service Areas</a>
     <a href="#insurance">Insurance</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main>
-
-<section class="hero" id="home">
-  <div class="container">
-    <h1>Every Child Deserves to Learn at Their Own Pace</h1>
-
-    <h2>Welcome to Everkind ABA Therapy LLC</h2>
-
-    <p>
-      Compassionate, individualized Applied Behavior Analysis
-      (ABA) therapy for children ages 2–10 in
-      Fredericksburg, Virginia.
-    </p>
-
-    <p>
-      We believe every child is unique.
-      We do not rush children.
-      We meet them where they are and help them
-      grow one meaningful step at a time.
-    </p>
-
-    <a class="btn" href="#contact">Connect With Our Team</a>
-  </div>
-</section>
-
-<section id="about">
-  <div class="container">
-    <h2>About Everkind ABA Therapy</h2>
-
-    <p>
-      At Everkind ABA Therapy LLC, we believe every child
-      has unique strengths, abilities, interests, and ways
-      of learning.
-    </p>
-
-    <p>
-      Our philosophy is built on patience, understanding,
-      encouragement, and meaningful progress.
-    </p>
-
-    <p>
-      We work with children step by step, respecting
-      their comfort level, communication preferences,
-      developmental needs, and individual learning styles.
-    </p>
-
-    <p>
-      Our goal is to create a supportive environment
-      where children feel understood, respected,
-      and encouraged to develop important life skills.
-    </p>
-
-    <div class="quote">
-      "We don't expect children to learn our way.
-      We find the best way to teach them."
-    </div>
-  </div>
-</section>
-
-<section class="soft" id="services">
-  <div class="container">
-    <h2 class="center">Our ABA Therapy Services</h2>
-
-    <p class="center">
-      Individualized ABA therapy services for children
-      ages 2–10.
-    </p>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>Clinic-Based ABA Therapy</h3>
-        <p>
-          Structured, supportive learning opportunities
-          designed to help children develop communication,
-          social, and daily living skills.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>In-Home ABA Therapy</h3>
-        <p>
-          Individualized support within the child's
-          familiar home environment, with opportunities
-          to practice meaningful everyday skills.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>School-Based ABA Therapy</h3>
-        <p>
-          Collaborative support focused on learning,
-          communication, independence, and participation
-          in educational environments.
-        </p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="approach">
-  <div class="container">
-    <h2 class="center">Our Approach: Small Steps, Meaningful Progress</h2>
-
-    <p class="center">
-      At Everkind ABA Therapy, progress is not a race.
-      Every small step matters.
-    </p>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>Every Child Learns Differently</h3>
-        <p>
-          No two children are alike. We adapt teaching
-          strategies to each child's strengths, interests,
-          communication preferences, and learning needs.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>We Never Rush Progress</h3>
-        <p>
-          We build skills gradually, celebrate small
-          achievements, and provide children with the
-          time and encouragement they need.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Individualized Learning Goals</h3>
-        <p>
-          Treatment goals are developed and reviewed
-          according to each child's needs, abilities,
-          and progress.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Learning Through Connection</h3>
-        <p>
-          We use engaging, child-centered activities
-          that reflect each child's interests and
-          preferred ways of learning.
-        </p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section class="sage" id="team">
-  <div class="container">
-    <h2>Weekly RBT Team Meetings</h2>
-
-    <p>
-      At Everkind ABA Therapy, collaboration and
-      continuous improvement are important parts
-      of our approach.
-    </p>
-
-    <p>
-      Our approach includes weekly discussions with
-      Registered Behavior Technicians (RBTs) and
-      clinical supervisors to evaluate each child's
-      progress and identify opportunities for improvement.
-    </p>
-
-    <h3>During our weekly discussions, we review:</h3>
-
-    <ul>
-      <li>Each child's progress and achievements</li>
-      <li>Skills that need additional attention</li>
-      <li>Challenges encountered during therapy</li>
-      <li>Strategies that may improve learning</li>
-      <li>Individual treatment goals and priorities</li>
-      <li>Adjustments needed to better support each child</li>
-    </ul>
-
-    <p>
-      Our goal is to continually improve the support
-      each child receives while keeping their individual
-      needs and preferences at the center of care.
-    </p>
-  </div>
-</section>
-
-<section id="credentials">
-  <div class="container">
-    <h2 class="center">Credentials & Professional Qualifications</h2>
-
-    <p class="center">
-      We believe families deserve clear information
-      about the qualifications and clinical oversight
-      of the professionals supporting their children.
-    </p>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>Board Certified Behavior Analysts</h3>
-        <p>
-          BCBAs are professionals certified in behavior
-          analysis who may oversee assessments,
-          treatment planning, and clinical supervision.
-        </p>
-        <p><strong>Supervising BCBA:</strong> [Name, Credentials]</p>
-        <p><strong>License:</strong> [Verification Details]</p>
-      </div>
-
-      <div class="card">
-        <h3>Registered Behavior Technicians</h3>
-        <p>
-          RBTs are certified paraprofessionals who
-          implement behavior-analytic services
-          under appropriate supervision.
-        </p>
-        <p><strong>RBT Team:</strong> [Team Details]</p>
-      </div>
-
-      <div class="card">
-        <h3>Clinical Leadership</h3>
-        <p>
-          Our clinical leadership information
-          will be provided here.
-        </p>
-        <p><strong>Clinical Director:</strong> [Name, Credentials]</p>
-        <p><strong>Professional Verification:</strong> [Details]</p>
-      </div>
-
-    </div>
-
-    <p>
-      Professional names, licenses, and certifications
-      will be listed after verification.
-    </p>
-  </div>
-</section>
-
-<section class="blue" id="parents">
-  <div class="container">
-    <h2>For Parents & Families</h2>
-
-    <p>
-      Families are important partners in a child's
-      development.
-    </p>
-
-    <p>
-      We believe in listening to parents, understanding
-      their priorities, and creating meaningful goals
-      that support everyday life.
-    </p>
-
-    <h3>How to Get Started</h3>
-
-    <ol>
-      <li>Contact Everkind ABA Therapy.</li>
-      <li>Discuss your child's needs and goals.</li>
-      <li>Review service availability and insurance.</li>
-      <li>Arrange an appropriate clinical assessment.</li>
-      <li>Develop an individualized treatment plan.</li>
-    </ol>
-
-    <p>
-      We value open communication, family participation,
-      and celebrating progress together.
-    </p>
-  </div>
-</section>
-
-<section id="insurance">
-  <div class="container">
-    <h2>Insurance & Payment Information</h2>
-
-    <p>
-      Our team can help families understand the
-      insurance verification and authorization process.
-    </p>
-
-    <p>
-      <strong>Participating Insurance Plans:</strong>
-      [Insurance Plans Pending Confirmation]
-    </p>
-
-    <p>
-      Coverage, eligibility, authorizations, and
-      service availability must be confirmed
-      before treatment begins.
-    </p>
-  </div>
-</section>
-
-<section class="sage" id="contact">
-  <div class="container center">
-    <h2>Contact Everkind ABA Therapy</h2>
-
-    <p>
-      Every child's journey is different.
-      We would love to learn more about your family's needs.
-    </p>
-
-    <p><strong>Service Area:</strong> Fredericksburg, Virginia</p>
-
-    <p><strong>Phone:</strong> [Business Phone Number]</p>
-
-    <p><strong>Email:</strong> [Business Email Address]</p>
-
-    <p><strong>Children Served:</strong> Ages 2–10</p>
-
-    <p>
-      Contact information will be updated when
-      our business phone number and email are finalized.
-    </p>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <p><strong>Everkind ABA Therapy LLC</strong></p>
-  <p>Every Child Deserves to Learn at Their Own Pace.</p>
-  <p>Fredericksburg, Virginia</p>
-  <p>&copy; 2026 Everkind ABA Therapy LLC. All rights reserved.</p>
-</footer>
-
-</body>
-</html>
+    <a href
